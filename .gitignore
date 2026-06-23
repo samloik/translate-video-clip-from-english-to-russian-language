@@ -1,0 +1,123 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+.env
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyCharm / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Logs
+*.log
+
+# Database / SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project-specific: large video/audio files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+
+# Output directories (processed videos, subtitles, etc.)
+output/
+results/
+temp/
+cache/
+downloads/
+models/
+
+# Secret / sensitive files (API keys, tokens)
+*.key
+*.pem
+*.crt
+*.p12
+*.json
+*.yaml
+*.yml
+config/local_settings.py
+credentials.json
+secrets.py
+
+# Machine learning model files (large)
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.onnx
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose.override.yml
+
+# Environment variables
+.env.local
+.env.production
